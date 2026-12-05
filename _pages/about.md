@@ -11,7 +11,7 @@ redirect_from:
 - Professor, School of Electrical Engineering, Wuhan University, China
 - Previous Affiliation: Chalmers University of Technology, Sweden/Wuhan University of Technology, China/Queensland University of Technology, Australia/Nanyang Technological University, Singapore. 
 - IEEE Senior Member, EU Marie Skłodowska-Curie Fellow (MSCA-IF)
-- Google Scholar: https://scholar.google.com/citations?hl=en&user=Q9wJWuIAAAAJ
+- Google Scholar: https://scholar.google.com/citations?user=Q9wJWuIAAAAJ&hl=en
 - Email: yangli [at] ieee.org
 
 Research Interests
