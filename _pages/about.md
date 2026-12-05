@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Yang Li (李旸), Ph.D., SMIEEE"
+title: "Yang Li (李旸) Wuhan University"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
@@ -11,6 +11,7 @@ redirect_from:
 - Professor, School of Electrical Engineering, Wuhan University, China
 - Previous Affiliation: Chalmers University of Technology, Sweden/Wuhan University of Technology, China/Queensland University of Technology, Australia/Nanyang Technological University, Singapore. 
 - IEEE Senior Member, EU Marie Skłodowska-Curie Fellow (MSCA-IF)
+- Google Scholar: https://scholar.google.com/citations?hl=en&user=Q9wJWuIAAAAJ
 - Email: yangli [at] ieee.org
 
 Research Interests
