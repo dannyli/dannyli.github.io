@@ -36,6 +36,8 @@ News and Updates
 
 ### 2026
 
+- **2026-12-16**: Our paper titled [AI-driven remaining useful life prediction of electric vehicle battery packs using implicit physics-informed neural network](publication/J104) has been published at ***IEEE Transactions on Consumer Electronics*** [[Link](https://doi.org/10.1109/TCE.2026.3764781)]. 
+
 - **2026-11-30**: Our paper titled [Filter-augmented reinforcement learning for battery fast charging with state of health and plating-aware reward design](publication/J103) has been published at ***IEEE Transactions on Transportation Electrification*** [[Link](https://doi.org/10.1109/TTE.2026.3758282)]. 
 
 - **2026-10-26**: Our paper titled [A method for quantifying fuel cell degradation power loss mechanisms based on an identifiability-driven physics-informed neural network](publication/J102) has been published at ***Energy*** [[Link](https://doi.org/10.1016/j.energy.2026.142937)]. 
